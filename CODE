@@ -1,0 +1,66 @@
+// Scientific Calculator in C++
+// Features:
+// - Basic arithmetic (+, -, *, /)
+// - Power, square root
+// - Trigonometric functions (sin, cos, tan)
+// - Logarithmic functions (log, log10)
+
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+void showMenu() {
+    cout << "\n--- Scientific Calculator ---\n";
+    cout << "1. Addition\n";
+    cout << "2. Subtraction\n";
+    cout << "3. Multiplication\n";
+    cout << "4. Division\n";
+    cout << "5. Power (x^y)\n";
+    cout << "6. Square Root\n";
+    cout << "7. Sine\n";
+    cout << "8. Cosine\n";
+    cout << "9. Tangent\n";
+    cout << "10. Natural Log (ln)\n";
+    cout << "11. Log base 10\n";
+    cout << "12. Exit\n";
+}
+
+int main() {
+    int choice;
+    double a, b;
+
+    while (true) {
+        showMenu();
+        cout << "Enter your choice: ";
+        cin >> choice;
+
+        switch (choice) {
+            case 1:
+                cout << "Enter two numbers: "; cin >> a >> b;
+                cout << "Result: " << a + b << endl;
+                break;
+
+            case 2:
+                cout << "Enter two numbers: "; cin >> a >> b;
+                cout << "Result: " << a - b << endl;
+                break;
+
+            case 3:
+                cout << "Enter two numbers: "; cin >> a >> b;
+                cout << "Result: " << a * b << endl;
+                break;
+
+            case 4:
+                cout << "Enter two numbers: "; cin >> a >> b;
+                if (b != 0)
+                    cout << "Result: " << a / b << endl;
+                else
+                    cout << "Error: Division by zero!" << endl;
+                break;
+
+            case 5:
+                cout << "Enter base and exponent: "; cin >> a >> b;
+                cout << "Result: " << pow(a, b) << endl;
+                break;
+
+            case 6:
